@@ -1,0 +1,22 @@
+<svg width="300" height="300" viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" role="img">
+<title>APPLE IDE icon</title>
+<desc>A red apple icon with APL programming symbols embossed on its surface, representing the APPLE APL IDE</desc>
+<defs>
+<linearGradient id="appleskin" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0%" stop-color="#F0523F"/>
+<stop offset="60%" stop-color="#C21E2B"/>
+<stop offset="100%" stop-color="#7E1220"/>
+</linearGradient>
+</defs>
+<rect x="0" y="0" width="300" height="300" rx="52" fill="#1E2A22"/>
+<path d="M150 235 Q80 235 72 168 Q66 110 108 92 Q130 82 150 96 Q170 82 192 92 Q234 110 228 168 Q220 235 150 235 Z" fill="url(#appleskin)" stroke="#5C0E17" stroke-width="1.5"/>
+<path d="M150 96 Q140 70 150 48" fill="none" stroke="#5C3A20" stroke-width="6" stroke-linecap="round"/>
+<path d="M150 65 Q175 50 190 62 Q172 72 150 78 Z" fill="#4E7A34"/>
+<ellipse cx="112" cy="120" rx="14" ry="20" fill="#FF9E8F" opacity="0.35"/>
+<g fill="#F5E9C8" opacity="0.85" font-family="'Courier New', monospace" font-size="26" font-weight="700" text-anchor="middle">
+<text x="150" y="145">⍴</text>
+<text x="110" y="185">⍳</text>
+<text x="190" y="185">←</text>
+<text x="150" y="215">∘.×</text>
+</g>
+</svg>

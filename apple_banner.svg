@@ -1,0 +1,28 @@
+<svg width="1200" height="300" viewBox="0 0 1200 300" xmlns="http://www.w3.org/2000/svg" role="img">
+<title>APPLE banner</title>
+<desc>README banner for APPLE, the APL IDE, showing an apple with APL symbols beside the project name and tagline</desc>
+<defs>
+<linearGradient id="appleskinB" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0%" stop-color="#F0523F"/>
+<stop offset="60%" stop-color="#C21E2B"/>
+<stop offset="100%" stop-color="#7E1220"/>
+</linearGradient>
+</defs>
+<rect x="0" y="0" width="1200" height="300" rx="20" fill="#1E2A22"/>
+<g transform="translate(30,20) scale(0.867)">
+<rect x="0" y="0" width="300" height="300" rx="40" fill="#233128"/>
+<path d="M150 235 Q80 235 72 168 Q66 110 108 92 Q130 82 150 96 Q170 82 192 92 Q234 110 228 168 Q220 235 150 235 Z" fill="url(#appleskinB)" stroke="#5C0E17" stroke-width="1.5"/>
+<path d="M150 96 Q140 70 150 48" fill="none" stroke="#5C3A20" stroke-width="6" stroke-linecap="round"/>
+<path d="M150 65 Q175 50 190 62 Q172 72 150 78 Z" fill="#4E7A34"/>
+<ellipse cx="112" cy="120" rx="14" ry="20" fill="#FF9E8F" opacity="0.35"/>
+<g fill="#F5E9C8" opacity="0.85" font-family="'Courier New', monospace" font-size="26" font-weight="700" text-anchor="middle">
+<text x="150" y="145">⍴</text>
+<text x="110" y="185">⍳</text>
+<text x="190" y="185">←</text>
+<text x="150" y="215">∘.×</text>
+</g>
+</g>
+<text x="300" y="145" font-family="'Segoe UI', Arial, sans-serif" font-size="72" font-weight="700" fill="#F5E9C8" letter-spacing="4">APPLE</text>
+<text x="302" y="185" font-family="'Segoe UI', Arial, sans-serif" font-size="22" fill="#B7C9AE">APL Interpreted Development Environment</text>
+<text x="302" y="220" font-family="'Segoe UI', Arial, sans-serif" font-size="17" fill="#7E9270">Part of the Fragillidae IDE Suite 2</text>
+</svg>
