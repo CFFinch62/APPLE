@@ -75,6 +75,8 @@ def get_args() -> list[str]:
         "--icon", "apple_icon.png",
         "--add-data", f"apple_icon.svg{sep}.",
         "--add-data", f"apple_banner.svg{sep}.",
+        "--add-data", f"themes{sep}themes",
+        "--add-data", f"docs{sep}docs",
     ]
 
     if system == "Darwin":
